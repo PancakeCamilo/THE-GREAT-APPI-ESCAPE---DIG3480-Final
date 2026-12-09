@@ -11,7 +11,7 @@
 
 #
 
-### The game has a lot of modifications, but the two major and minor ones are the aforementioned bomb and shield items.
+### The game has a lot of modifications, such as ending scenes and sound effects, but the two major and minor ones are the aforementioned bomb and shield items.
 
 ### The biggest challenge was finding a way to piece everything together. We had scripts that worked and art that was good, but slowly getting there bit by bit was the hardest part for sure. We had to plan ahead of time who would do what and then work based off small task. It was fun but very tedious.
 
