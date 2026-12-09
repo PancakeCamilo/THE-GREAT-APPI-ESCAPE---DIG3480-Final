@@ -1,6 +1,6 @@
-# DIG3480 FINAL
+# THE GREAT APPI ESCAPE - DIG3480 Final README
 
-### Our team is Coding Reigns.
+### Our team is the Coding Reigns.
 ### Our members are Adrian Acosta-Cotto, Camilo Casallas, and John Nicholson.
 
 #
