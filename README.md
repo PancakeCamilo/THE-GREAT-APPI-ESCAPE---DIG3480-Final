@@ -1,8 +1,7 @@
 # DIG3480 FINAL
 
 ### Our team is Coding Reigns.
-### Our members are Adrian Acosta-Cotto,
-### Camilo Casallas, and John Nicholson.
+### Our members are Adrian Acosta-Cotto, Camilo Casallas, and John Nicholson.
 
 #
 
@@ -14,12 +13,9 @@
 
 ### The game has a lot of modifications, but the two major and minor ones are the aforementioned bomb and shield items.
 
-### The biggest challenge was finding a way to piece everything together. We had scripts that worked and art that
-### was good, but slowly getting there bit by bit was the hardest part for sure. We had to plan ahead of time who
-### would do what and then work based off small task. It was fun but very tedious.
+### The biggest challenge was finding a way to piece everything together. We had scripts that worked and art that was good, but slowly getting there bit by bit was the hardest part for sure. We had to plan ahead of time who would do what and then work based off small task. It was fun but very tedious.
 
-### We do not plan on continuing to work after this assignment as the game feels complete. We would like to try on
-### new challenges and different types of games instead.
+### We do not plan on continuing to work after this assignment as the game feels complete. We would like to try on new challenges and different types of games instead.
 
 #
 
