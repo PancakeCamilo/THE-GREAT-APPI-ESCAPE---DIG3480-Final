@@ -6,7 +6,7 @@
 #
 
 ### Adrian Acosta-Cotto created the Minor Mod: Pressing the space bar throws a bomb that hurts enemies.
-### John Nicholson created the Major Mod: Making a pick-up shield that leaves upon touching an enemy.
+### John Nicholson created the Major Mod: Making a pick-up shield that leaves upon touching an enemy and has visual indicator.
 ### Camilo Casallas drew the artwork, fixed all scripts that needed editing, and put it all together in Unity.
 
 #
