@@ -13,7 +13,7 @@
 
 ### The game has a lot of modifications, such as ending scenes and sound effects, but the two major and minor ones are the aforementioned bomb and shield items.
 
-### The biggest challenge was finding a way to piece make the game whole. We had scripts that worked and art that was good, but slowly getting there bit by bit was the hardest part for sure. We had to plan ahead of time who would do what and then work based off small task. It was fun but very tedious.
+### We had scripts that worked and art that was good, but slowly getting there bit by bit was the hardest part for sure. We had to plan ahead of time who would do what task and then work based off that. It was fun but very tedious.
 
 ### We do not plan on continuing to work after this assignment as the game feels complete. We would like to try on new challenges and different types of games instead.
 
